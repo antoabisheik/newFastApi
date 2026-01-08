@@ -1,0 +1,70 @@
+CameraHMR Lightweight Deployment Package - File Manifest
+========================================================
+
+📦 Package Size: ~568KB (code only, excludes model files)
+
+📁 Main Scripts (3 files)
+  ✅ websocket_smpl_pipeline_lightweight.py - Main WebSocket server
+  ✅ mesh_estimator_lightweight.py         - Lightweight model loader
+  ✅ extract_weights.py                    - Weight extraction tool
+
+📁 Core Module (47 Python files)
+  ✅ core/__init__.py
+  ✅ core/camerahmr_model.py              - Main CameraHMR model
+  ✅ core/constants.py                     - Configuration constants
+
+  📂 core/backbones/                      - Model backbones
+  📂 core/cam_model/                      - Camera model
+  📂 core/components/                     - Model components
+  📂 core/datasets/                       - Dataset utilities
+  📂 core/heads/                          - Model heads
+  📂 core/utils/                          - Utility functions
+
+📁 Configuration
+  ✅ requirements.txt                      - Python dependencies
+  ✅ README.md                            - Setup instructions
+  ✅ MANIFEST.txt                         - This file
+  ✅ setup.sh                             - Setup script
+
+📁 Model Files Directory (user must copy)
+  ⚠️  scripts/data/models/SMPL_NEUTRAL.pkl
+  ⚠️  scripts/data/pretrained-models/camerahmr_checkpoint_cleaned.ckpt
+  ⚠️  scripts/data/pretrained-models/cam_model_cleaned.ckpt
+  ⚠️  scripts/data/smpl_mean_params.npz
+
+📁 Generated Files (after setup)
+  🔧 scripts/data/pretrained-models/camerahmr_weights_only.pth (2.5GB)
+  🔧 websocket_data/                      (runtime output)
+  🔧 websocket_data_archive/              (archived sessions)
+
+========================================================
+
+🚫 Excluded from Package (not needed for deployment):
+  • Training scripts (camerahmr_trainer.py, densekp_trainer.py)
+  • Demo scripts (demo.py, demo_keypoints.py)
+  • Test scripts (test_*.py)
+  • Evaluation scripts (eval.py)
+  • Dataset visualization tools
+  • Development documentation
+  • Alternative pipeline versions
+  • Jupyter notebooks
+  • Build artifacts
+  • Cache files
+
+========================================================
+
+✅ What's Included:
+  • Minimal code for running WebSocket SMPL pipeline
+  • Lightweight weight loading (2.5GB instead of 7.5GB)
+  • Core CameraHMR model and utilities
+  • Setup and deployment tools
+
+📊 Space Savings:
+  • Code only: 568KB
+  • With lightweight weights: ~3GB total
+  • vs Original with full checkpoint: ~8GB total
+  • Savings: ~5GB (62.5%)
+
+========================================================
+Generated: 2026-01-06
+Version: Lightweight Deployment v1.0

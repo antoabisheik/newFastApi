@@ -1,0 +1,138 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environments
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+lightweight_venv/
+websocket_smpl_env/
+
+# Model files and checkpoints
+*.pth
+*.pt
+*.ckpt
+*.pkl
+*.bin
+*.safetensors
+*.h5
+*.hdf5
+*.npz
+*.npy
+
+# Model directories
+scripts/data/
+model/
+models/
+pretrained-models/
+checkpoints/
+
+# Image and video files
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.bmp
+*.tiff
+*.webp
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.obj
+*.mtl
+
+# Image/video directories
+demo_images/
+demo_images_new/
+output_images~/
+output_test/
+output_test_new/
+extracted_frames/
+extracted_frames_new/
+demo_cluster_new/
+websocket_data/
+websocket_data_archive/
+test_main/
+test_model/
+canonical/
+
+# Data directories
+cluster_json_results/
+cluster_output_nohead/
+cluster_output_video_pipeline/
+main_output_lmza_objtobin_int16_3decimal/
+pose_normalization_pipeline/
+yolo_smpl_clustering_results/
+yolo_smpl_clustering_results_single/
+seg/
+
+# Archives
+*.zip
+*.tar.gz
+*.tar
+*.rar
+*.7z
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Logs
+*.log
+logs/
+
+# Detectron2
+detectron2_repo/
+
+# Temporary files
+*.tmp
+*.temp
+*.cache
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Specific directories to ignore
+# (Only ignore the original CameraHMR repo if it exists as a subdirectory)
+# core/demo_images/  # Uncomment if you want to ignore demo images in core/
+
+# YOLO model files (keep .py files, ignore model weights)
+yolov*.pt
+
+# Shell scripts (optional - uncomment if you want to track them)
+# *.sh
+
+# Batch files (optional - uncomment if you want to track them)
+# *.bat

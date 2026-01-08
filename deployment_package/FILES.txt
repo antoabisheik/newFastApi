@@ -1,0 +1,71 @@
+DEPLOYMENT PACKAGE - COMPLETE FILE LIST
+========================================
+
+Root Directory Files:
+--------------------
+README.md                                - Setup and usage instructions
+MANIFEST.txt                            - Package contents manifest
+DEPLOYMENT_CHECKLIST.md                 - Deployment checklist
+FILES.txt                               - This file
+setup.sh                                - Automated setup script
+requirements.txt                        - Python dependencies
+
+Main Scripts:
+------------
+websocket_smpl_pipeline_lightweight.py  - WebSocket server (main entry point)
+mesh_estimator_lightweight.py           - Lightweight model loader
+extract_weights.py                      - Weight extraction tool
+
+Core Module Structure:
+---------------------
+core/
+├── __init__.py
+├── camerahmr_model.py
+├── constants.py
+├── backbones/
+│   ├── __init__.py
+│   └── vit.py
+├── cam_model/
+│   ├── __init__.py
+│   ├── fl_net.py
+│   └── backbone/
+│       ├── __init__.py
+│       ├── hrnet.py
+│       └── utils.py
+├── components/
+│   ├── __init__.py
+│   ├── pose_transformer.py
+│   └── t_cond_mlp.py
+├── datasets/
+│   ├── __init__.py
+│   ├── dataset.py
+│   ├── dataset_train.py
+│   ├── dataset_val.py
+│   └── utils.py
+├── heads/
+│   ├── __init__.py
+│   └── smpl_head_cliff.py
+└── utils/
+    ├── __init__.py
+    ├── geometry.py
+    ├── renderer_pyrd.py
+    ├── utils_detectron2.py
+    └── (other utility files)
+
+Model Files Directory:
+---------------------
+scripts/
+└── data/
+    ├── models/
+    │   └── README.txt (placeholder - user must copy SMPL_NEUTRAL.pkl)
+    └── pretrained-models/
+        └── README.txt (placeholder - user must copy checkpoints)
+
+Total Files:
+-----------
+Python files (.py): 50
+Documentation (.md, .txt): 6
+Scripts (.sh): 1
+Total: ~57 files
+Package size: ~568KB (excluding model files)
+
